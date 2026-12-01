@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-01",
+  "level": "B1",
+  "model": "openai/gpt-oss-120b",
+  "stats": {
+    "calls": 24,
+    "json_retries": 0,
+    "rate_limit_waits": 0,
+    "tokens": 28921
+  },
+  "articles": [
+    {
+      "source": "ABC",
+      "title": "EE.UU. admite seis décadas de ocultaciones y engaños de la CIA sobre el asesinato de JFK",
+      "summary": "Durante décadas, la CIA ocultó información sobre el asesinato de John Fitzgerald Kennedy y se dedicó a desacreditar a quienes cuestionaban la versión oficial del magnicidio, incluso cuando sus propios responsables sabían que habían privado de información relevante a quienes habían sido encargados de esclarecerlo. Tres altos cargos de los servicios de inteligencia norteamericanos ofrecieron testimonios falsos o engañosos, algunos bajo juramento. Uno de ellos llegó incluso a ejercer de enlace entre la CIA y el Capitolio para una investigación sobre unos hechos en los que él mismo había intervenido, algo que ocultó a los investigadores.Estas son solo algunas de las conclusiones de un informe de 73 páginas elaborado por el Comité de Supervisión de la Cámara de Representantes de Estados Unidos, que recomienda una reprobación formal de la CIA por su comportamiento antes y después del asesinato del presidente número 35, el 22 de noviembre de 1963 en Dallas. El documento es el resultado de casi veinte meses de trabajo parlamentario tras la orden de Donald Trump, nada más regresar a la Casa Blanca, de desclasificar los archivos del magnicidio.La CIA hizo todo lo posible por ocultar el verdadero alcance de sus actividades en aquellos años, su interés previo por el presunto asesino del presidente, Lee Harvey Oswald , y sus vínculos con algunas de las personas con las que este había tenido contacto. «Las teorías de la conspiración sobre JFK proliferaron mientras el Gobierno federal ocult",
+      "link": "https://www.abc.es/internacional/eeuu-admite-seis-decadas-ocultaciones-enganos-cia-20261130195034-nt.html",
+      "title_adapted": "Informe acusa a la CIA de ocultar información sobre el asesinato de JFK",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "Un informe del Comité de Supervisión de la Cámara EE.UU. dice que la CIA ocultó datos del asesinato de JFK",
+          "en": "A report from the U.S. House Oversight Committee says that the CIA concealed data about JFK's assassination."
+        },
+        {
+          "es": "Tres altos funcionarios de la CIA dieron testimonios falsos, algunos bajo juramento, para proteger la versión oficial",
+          "en": "Three senior CIA officials gave false testimony, some under oath, to protect the official version."
+        },
+        {
+          "es": "Uno de esos funcionarios también fue enlace entre la CIA y el Congreso en la investigación del caso",
+          "en": "One of those officials also served as a liaison between the CIA and Congress in the investigation of the case."
+        },
+        {
+          "es": "El informe, de 73 páginas, recomienda una reprimenda formal a la CIA por su conducta antes y después del asesinato",
+          "en": "The 73-page report recommends a formal reprimand of the CIA for its conduct before and after the assassination."
+        },
+        {
+          "es": "El documento se elaboró tras la orden de Donald Trump de desclasificar los archivos del magnicidio",
+          "en": "The document was prepared following Donald Trump's order to declassify the files on the assassination."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "informe",
+          "lemma": "informe",
+          "en": "report",
+          "pos": "noun"
+        },
+        {
+          "word": "ocultó",
+          "lemma": "ocultar",
+          "en": "hid",
+          "pos": "verb"
+        },
+        {
+          "word": "asesinato",
+          "lemma": "asesinato",
+          "en": "murder",
+          "pos": "noun"
+        },
+        {
+          "word": "juramento",
+          "lemma": "juramento",
+          "en": "oath",
+          "pos": "noun"
+        },
+        {
+          "word": "desclasificar",
+          "lemma": "desclasificar",
+          "en": "declassify",
+          "pos": "verb"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Quién ordenó desclasificar los archivos del magnicidio?",
+          "options": [
+            "Joe Biden",
+            "Donald Trump",
+            "Barack Obama"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántas páginas tiene el informe?",
+          "options": [
+            "50",
+            "73",
+            "100"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué recomienda el informe a la CIA?",
+          "options": [
+            "una multa",
+            "una reprimenda formal",
+            "ninguna acción"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "faithfulness": 3,
+        "level_fit": 4,
+        "translation": 5,
+        "issues": [
+          "Adapted text omits several details from the original, such as the CIA’s effort to discredit critics, its prior interest in Lee Harvey Oswald, and the fact that the liaison concealed his own involvement in the investigation",
+          "It leaves out the context that the report resulted from almost twenty months of parliamentary work after Donald Trump’s order upon returning to the White House",
+          "The term “reprimenda formal” is used instead of the original “reprobación formal”, a slight shift in wording",
+          "The adapted version does not mention the CIA’s broader attempt to hide the true scope of its activities during that period"
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "20minutos",
+      "title": "Feijóo promete gobernar \"para todos\" y avisa de la fuerza del PP en el futuro Ejecutivo: \"Tenemos el 72% de diputados del cambio\"",
+      "summary": "El líder del PP pide \"lealtad\" al Ejecutivo en funciones, \"especialmente en asuntos que comprometen al futuro del país\". \"Creo que debe actuar con responsabilidad y espero que así sea, así se lo pido Gobierno en funciones derrotado en las urnas\"",
+      "link": "https://www.20minutos.es/nacional/feijoo-promete-gobernar-para-todos-avisa-fuerza-pp-futuro-ejecutivo-tenemos-72-diputados-cambio_7068165_0.html",
+      "title_adapted": "Feijóo promete gobernar para todos y habla del futuro del PP",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "El líder del PP, Feijóo, promete gobernar \"para todos\".",
+          "en": "The leader of the PP, Feijóo, promises to govern \"for everyone\"."
+        },
+        {
+          "es": "Advierte que el PP será fuerte en el futuro Ejecutivo.",
+          "en": "He warns that the PP will be strong in the future executive."
+        },
+        {
+          "es": "Afirma que el partido tiene el 72 % de los diputados del cambio.",
+          "en": "He claims that the party has 72% of the change's deputies."
+        },
+        {
+          "es": "Pide lealtad al Gobierno en funciones, sobre todo en asuntos importantes.",
+          "en": "He calls for loyalty to the government in office, especially on important matters."
+        },
+        {
+          "es": "Señala que el Gobierno en funciones perdió las urnas.",
+          "en": "He points out that the government in office lost the ballot boxes."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "promete",
+          "lemma": "prometer",
+          "en": "promises",
+          "pos": "verb"
+        },
+        {
+          "word": "gobernar",
+          "lemma": "gobernar",
+          "en": "to govern",
+          "pos": "verb"
+        },
+        {
+          "word": "para todos",
+          "lemma": "para todos",
+          "en": "for everyone",
+          "pos": "expression"
+        },
+        {
+          "word": "lealtad",
+          "lemma": "lealtad",
+          "en": "loyalty",
+          "pos": "noun"
+        },
+        {
+          "word": "urnas",
+          "lemma": "urna",
+          "en": "ballot boxes/elections",
+          "pos": "noun"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Qué promete el líder del PP?",
+          "options": [
+            "gobernar \"para todos\"",
+            "renunciar",
+            "aumentar impuestos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué porcentaje de los diputados tiene el partido?",
+          "options": [
+            "72 %",
+            "50 %",
+            "30 %"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué perdió el Gobierno en funciones?",
+          "options": [
+            "las urnas",
+            "el poder judicial",
+            "el presupuesto"
+          ],
+          "answer": 0
+        }
+      ],
+      "evaluation": {
+        "faithfulness": 3,
+        "level_fit": 4,
+        "translation": 3,
+        "issues": [
+          "Adapted Spanish omits the original quote about acting with responsibility (\"Creo que debe actuar con responsabilidad y espero que así sea\")",
+          "Simplifies \"asuntos que comprometen al futuro del país\" to the vague \"asuntos importantes\"",
+          "English translation renders \"urnas\" as \"ballot boxes\", which is inaccurate and unnatural in English"
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "El País",
+      "title": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
+      "summary": "El líder del PP pone en valor que el PP aporta “el 72% de los diputados del cambio” ante la próxima negociación con Vox y pide “lealtad” al Gobierno en funciones de Pedro Sánchez",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-01/feijoo-defiende-ante-los-suyos-formar-un-gobierno-estable-cuyo-objetivo-sea-gobernar-y-no-aguantar-a-toda-costa.html",
+      "title_adapted": "Feijóo pide un gobierno estable y lealtad al PP",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "Feijóo, líder del PP, dice que el partido quiere un gobierno estable.",
+          "en": "Feijóo, leader of the PP, says that the party wants a stable government."
+        },
+        {
+          "es": "Afirma que el PP tiene el 72 % de los diputados del cambio.",
+          "en": "He claims that the PP has 72% of the change's deputies."
+        },
+        {
+          "es": "El PP negociará pronto con Vox para formar gobierno.",
+          "en": "The PP will soon negotiate with Vox to form a government."
+        },
+        {
+          "es": "Feijóo pide lealtad al gobierno en funciones de Pedro Sánchez.",
+          "en": "Feijóo asks for loyalty to the caretaker government of Pedro Sánchez."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "líder",
+          "lemma": "líder",
+          "en": "leader",
+          "pos": "noun"
+        },
+        {
+          "word": "estable",
+          "lemma": "estable",
+          "en": "stable",
+          "pos": "adjective"
+        },
+        {
+          "word": "afirma",
+          "lemma": "afirmar",
+          "en": "states",
+          "pos": "verb"
+        },
+        {
+          "word": "negociará",
+          "lemma": "negociar",
+          "en": "will negotiate",
+          "pos": "verb"
+        },
+        {
+          "word": "lealtad",
+          "lemma": "lealtad",
+          "en": "loyalty",
+          "pos": "noun"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Quién es el líder del PP?",
+          "options": [
+            "Feijóo",
+            "Pedro Sánchez",
+            "Vox"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué porcentaje de diputados del cambio tiene el PP?",
+          "options": [
+            "50 %",
+            "72 %",
+            "100 %"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Con qué partido negociará el PP para formar gobierno?",
+          "options": [
+            "PSOE",
+            "Vox",
+            "Ciudadanos"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "faithfulness": 4,
+        "level_fit": 4,
+        "translation": 4,
+        "issues": [
+          "The adapted Spanish omits the nuance that the stable government’s goal is to govern, not merely to endure (original: “cuyo objetivo sea gobernar y no aguantar a toda costa”).",
+          "The phrase “ante los suyos” (defending the idea before his own party) is not reflected in the adaptation.",
+          "The English translation of “diputados del cambio” as “the change's deputies” is literal but unclear and does not convey the intended meaning."
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "Europa Press",
+      "title": "Feijóo pide lealtad al Gobierno en funciones y apela a un Gobierno \"estable\" aunque sin mencionar a Vox",
+      "summary": "Promete de nuevo gobernar para todos y \"cumplir\" con lo prometido: \"España quiere una reconstrucción nacional y se la vamos a dar\"",
+      "link": "https://www.europapress.es/nacional/noticia-feijoo-pide-lealtad-gobierno-funciones-apela-gobierno-estable-acometer-reconstruccion-20261201133347.html",
+      "title_adapted": "Feijóo pide lealtad al Gobierno y un Gobierno estable",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "Feijóo ha pedido lealtad al Gobierno en funciones.",
+          "en": "Feijóo has asked for loyalty to the caretaker government."
+        },
+        {
+          "es": "También ha dicho que necesita un Gobierno estable.",
+          "en": "He also said that he needs a stable government."
+        },
+        {
+          "es": "Prometió gobernar para todos y cumplir sus promesas.",
+          "en": "He promised to govern for everyone and to keep his promises."
+        },
+        {
+          "es": "Aseguró que España quiere una reconstrucción nacional.",
+          "en": "He assured that Spain wants a national reconstruction."
+        },
+        {
+          "es": "Añadió que su partido va a dar esa reconstrucción.",
+          "en": "He added that his party will deliver that reconstruction."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "lealtad",
+          "lemma": "lealtad",
+          "en": "loyalty (to the government)",
+          "pos": "noun"
+        },
+        {
+          "word": "estable",
+          "lemma": "estable",
+          "en": "stable (government)",
+          "pos": "adjective"
+        },
+        {
+          "word": "prometió",
+          "lemma": "prometer",
+          "en": "promised",
+          "pos": "verb"
+        },
+        {
+          "word": "cumplir",
+          "lemma": "cumplir",
+          "en": "to fulfil/keep (promises)",
+          "pos": "verb"
+        },
+        {
+          "word": "reconstrucción",
+          "lemma": "reconstrucción",
+          "en": "reconstruction (national)",
+          "pos": "noun"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Qué ha pedido Feijóo al Gobierno en funciones?",
+          "options": [
+            "lealtad",
+            "dinero",
+            "apoyo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué tipo de Gobierno necesita según el texto?",
+          "options": [
+            "inestable",
+            "estable",
+            "temporal"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué quiere España según Feijóo?",
+          "options": [
+            "una reconstrucción nacional",
+            "más impuestos",
+            "un nuevo rey"
+          ],
+          "answer": 0
+        }
+      ],
+      "evaluation": {
+        "faithfulness": 3,
+        "level_fit": 4,
+        "translation": 5,
+        "issues": [
+          "The adapted Spanish omits the original detail that Feijóo did not mention Vox (\"aunque sin mencionar a Vox\").",
+          "The phrase \"necesita un Gobierno estable\" changes the nuance from the original \"apela a un Gobierno estable\" (calls for a stable government).",
+          "The original says \"se la vamos a dar\" (we will give it), implying the government, while the adaptation says \"su partido va a dar esa reconstrucción\" (his party will deliver it), altering the subject."
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "ABC",
+      "title": "Mezquita Ishbilia vuelve a pedir al Ayuntamiento de Sevilla la cesión del Pabellón de Marruecos para la creación de un centro islámico",
+      "summary": "Una de las comunidades islámicas más numerosas de Sevilla, Mezquita Ishbilia , ha vuelto a pedir al Ayuntamiento de Sevilla la cesión del Pabellón de Marruecos de 1929 para poder instalar allí un centro islámico. La entidad solicita una reunión con el alcalde para que les deje el edificio con el compromiso de asumir su conservación. De esta forma la Comunidad Islámica Mezquita Ishbilia renueva una solicitud que ya presentó en octubre de 2021 para obtener la cesión de dicho pabellón de titularidad municipal. La entidad, cuyo presidente es Yihad Sarasua Helices, plantea destinar el inmueble al Centro Islámico de Sevilla, un espacio que define como un «centro de interpretación» y no como una mezquita. En el proyecto participarían también el Movimiento Interreligioso de Sevilla, el Centro de Estudios Árabes, Casa Árabe, el Instituto Halal y la delegación de la Comisión Islámica de España.La iniciativa pretende convertir el edificio en un referente cultural y de integración de la comunidad musulmana en la ciudad, además de ofrecer información y servicios a los turistas musulmanes que visitan Sevilla. Entre otras cuestiones, el centro facilitaría información sobre lugares de oración, mezquitas y establecimientos de gastronomía halal, un ámbito que la entidad considera poco desarrollado y con potencial para atraer visitantes.En el escrito, la comunidad solicita una reunión con la Alcaldía para presentar el proyecto, que se estudie la posible cesión del inmueble y que se le informe d",
+      "link": "https://www.abc.es/sevilla/ciudad/mezquita-ishbilia-vuelve-pedir-ayuntamiento-cesion-pabellon-20261201194856-nts.html",
+      "title_adapted": "Mezquita Ishbilia pide al Ayuntamiento de Sevilla el Pabellón de Marruecos para un centro islámico",
+      "topic": "Sociedad",
+      "pairs": [
+        {
+          "es": "La comunidad islámica Mezquita Ishbilia ha pedido al Ayuntamiento de Sevilla la cesión del Pabellón de Marruecos de 1929.",
+          "en": "The Islamic community Mezquita Ishbilia has asked the Seville City Council for the transfer of the 1929 Morocco Pavilion."
+        },
+        {
+          "es": "Quieren usar el edificio como Centro Islámico de Sevilla, un espacio de interpretación, no como mezquita.",
+          "en": "They want to use the building as the Islamic Center of Seville, an interpretive space, not as a mosque."
+        },
+        {
+          "es": "El presidente Yihad Sarasua Helices solicita una reunión con el alcalde para presentar el proyecto.",
+          "en": "President Yihad Sarasua Helices is requesting a meeting with the mayor to present the project."
+        },
+        {
+          "es": "Participan el Movimiento Interreligioso de Sevilla, la Casa Árabe y el Instituto Halal, entre otros.",
+          "en": "The Interfaith Movement of Seville, the Arab House and the Halal Institute, among others, are participating."
+        },
+        {
+          "es": "El centro ofrecerá información sobre lugares de oración, mezquitas y restaurantes halal para los turistas musulmanes.",
+          "en": "The center will provide information on prayer sites, mosques and halal restaurants for Muslim tourists."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "comunidad",
+          "lemma": "comunidad",
+          "en": "community",
+          "pos": "noun"
+        },
+        {
+          "word": "cesión",
+          "lemma": "ceder",
+          "en": "granting (the transfer)",
+          "pos": "noun"
+        },
+        {
+          "word": "interreligioso",
+          "lemma": "interreligioso",
+          "en": "interfaith",
+          "pos": "adjective"
+        },
+        {
+          "word": "turistas",
+          "lemma": "turista",
+          "en": "tourists",
+          "pos": "noun"
+        },
+        {
+          "word": "halal",
+          "lemma": "halal",
+          "en": "permissible according to Islamic law (used for food)",
+          "pos": "adjective"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Qué edificio quiere usar la comunidad islámica?",
+          "options": [
+            "Pabellón de Marruecos de 1929",
+            "Ayuntamiento de Sevilla",
+            "Casa Árabe"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es el objetivo del centro que quieren crear?",
+          "options": [
+            "ser una mezquita",
+            "ser un espacio de interpretación",
+            "ser una escuela"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tipo de información ofrecerá el centro?",
+          "options": [
+            "sobre lugares de oración, mezquitas y restaurantes halal",
+            "sobre eventos deportivos",
+            "sobre la historia de Sevilla"
+          ],
+          "answer": 0
+        }
+      ],
+      "evaluation": {
+        "faithfulness": 2,
+        "level_fit": 5,
+        "translation": 5,
+        "issues": [
+          "Omit mention of the previous October 2021 request for the pavilion",
+          "Omit several partner organisations such as the Centro de Estudios Árabes and the delegación de la Comisión Islámica de España",
+          "Omit the commitment to assume conservation of the building",
+          "Omit the broader aim of making the centre a cultural reference and integration point for the Muslim community"
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "20minutos",
+      "title": "Feijóo dedica su triunfo electoral a su difunto padre Saturnino, cuyo santo fue el 29-N: \"Estaría triste por la derrota del Dépor\"",
+      "summary": "El líder popular ha recordado la conversación que mantuvo con su padre la noche del 1 de marzo de 2009, cuando llamó a casa para comunicarle que había ganado las elecciones autonómicas gallegas.",
+      "link": "https://www.20minutos.es/nacional/feijoo-dedica-su-triunfo-electoral-su-difunto-padre-saturnino-cuyo-santo-fue-29-n-estaria-triste-por-derrota-depor_7068152_0.html",
+      "title_adapted": "Feijóo dedica su victoria a su padre fallecido",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "Feijóo dedicó su victoria electoral a su padre fallecido, Saturnino.",
+          "en": "Feijóo dedicated his electoral victory to his late father, Saturnino."
+        },
+        {
+          "es": "El santo de Saturnino es el 29 de noviembre.",
+          "en": "Saturnino's feast day is November 29."
+        },
+        {
+          "es": "Feijóo dijo que su padre estaría triste por la derrota del Dépor.",
+          "en": "Feijóo said that his father would be sad about Dépor's defeat."
+        },
+        {
+          "es": "Recordó que el 1 de marzo de 2009 llamó a su casa para contar la victoria.",
+          "en": "He recalled that on March 1, 2009, he called his house to announce the victory."
+        },
+        {
+          "es": "En esa llamada informó a su padre que había ganado las elecciones autonómicas gallegas.",
+          "en": "In that call, he informed his father that he had won the Galician regional elections."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "dedicó",
+          "lemma": "dedicar",
+          "en": "dedicated",
+          "pos": "verb"
+        },
+        {
+          "word": "fallecido",
+          "lemma": "fallecer",
+          "en": "deceased",
+          "pos": "adjective"
+        },
+        {
+          "word": "derrota",
+          "lemma": "derrota",
+          "en": "defeat",
+          "pos": "noun"
+        },
+        {
+          "word": "llamó",
+          "lemma": "llamar",
+          "en": "called",
+          "pos": "verb"
+        },
+        {
+          "word": "elecciones autonómicas",
+          "lemma": "elección autonómica",
+          "en": "regional elections",
+          "pos": "expression"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿A quién dedicó Feijóo su victoria electoral?",
+          "options": [
+            "a su madre",
+            "a su padre fallecido",
+            "a su partido"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué día es el santo de Saturnino?",
+          "options": [
+            "29 de noviembre",
+            "1 de marzo",
+            "15 de abril"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le contó Feijóo a su padre en la llamada del 1 de marzo de 2009?",
+          "options": [
+            "Que había perdido las elecciones",
+            "Que había ganado las elecciones autonómicas gallegas",
+            "Que iba a viajar"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "faithfulness": 4,
+        "level_fit": 5,
+        "translation": 5,
+        "issues": [
+          "The adapted sentence 'Recordó que el 1 de marzo de 2009 llamó a su casa...' changes the original nuance; the original says he called home (to his father's house), while 'llamó a su casa' could be read as calling his own house, introducing a minor factual inaccuracy."
+        ]
+      },
+      "checks": []
+    }
+  ]
+}

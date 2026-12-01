@@ -1,0 +1,938 @@
+{
+  "date": "2026-12-01",
+  "level": "B1",
+  "model": "openai/gpt-oss-120b",
+  "stats": {
+    "calls": 36,
+    "json_retries": 0,
+    "rate_limit_waits": 3,
+    "tokens": 43571
+  },
+  "articles": [
+    {
+      "source": "ABC",
+      "title": "Las bases de la Feria de Córdoba 2027 limitan a 10 las casetas de restauración y a seis las jóvenes",
+      "summary": "El Ayuntamiento de Córdoba acaba de publicar las bases de la Feria de Nuestra Señora de la Salud para 2027, que se acogen por primera vez a la nueva ordenanza, y que por lo tanto incluye algunas novedades. Habrá casetas jóvenes y de restauración, ambas con este nombre, pero con limitaciones.Las casetas para jóvenes tendrán una extensión de entre 300 y 400 metros cuadrados, con ambiente y música propios de este segmento de edad, pero que estarán limitadas a seis casetas, «ampliables en función de la propuesta de explotación». No estarán obligadas a disponer de cocina , por su particular propuesta.También entran en la nueva clasificación las casetas de restauración, que ya existían, y que son aquellas que estarán «destinadas a empresas relacionadas con la restauración, así como aquellas de colectivos y asociaciones cuyo fin sea exclusivamente el de restauración y que no sean gestionadas por la propia entidad».Son habituales en el recinto, sobre todo en la calle de Enmedio , con una decoración muy concreta y muchas mesas para servir alimentos. Estarán limitadas a diez, pero se podrá ampliar este número «en función de las parcelas disponibles y la propuestas de gestión de éstas».No habrá límites para las casetas de asociaciones y colectivos, las más numerosas, que estarán gestionadas bien por los propios miembros o bien a través de empresas que lo hagan de forma profesional. Se podrán acoger a días de cierre institucional, como sucede hasta ahora.PlazosLa documentación para solic",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/bases-feria-cordoba-2027-limitan-casetas-restauracion-20261201200953-nts.html",
+      "section": "Actualidad",
+      "title_adapted": "Bases de la Feria de Córdoba 2027: limitan casetas jóvenes y de restauración",
+      "topic": "Sociedad",
+      "pairs": [
+        {
+          "es": "El Ayuntamiento de Córdoba ha publicado las bases de la Feria de Nuestra Señora de la Salud 2027.",
+          "en": "The Córdoba City Council has published the guidelines for the 2027 Our Lady of Health Fair."
+        },
+        {
+          "es": "Por primera vez se aplica la nueva ordenanza, que introduce casetas jóvenes y de restauración.",
+          "en": "For the first time, the new ordinance is being applied, which introduces youth and food service booths."
+        },
+        {
+          "es": "Las casetas jóvenes tendrán entre 300 y 400 m² y estarán limitadas a seis.",
+          "en": "The youth booths will be between 300 and 400 square metres and will be limited to six."
+        },
+        {
+          "es": "No necesitan cocina y pueden ampliarse según la propuesta de explotación.",
+          "en": "They do not require a kitchen and can be expanded based on the operating proposal."
+        },
+        {
+          "es": "Las casetas de restauración se limitan a diez, pero pueden aumentarse si hay parcelas disponibles.",
+          "en": "The food service booths are limited to ten, but can be increased if there are available plots."
+        },
+        {
+          "es": "No hay límite para las casetas de asociaciones y colectivos, que siguen abiertas en la feria.",
+          "en": "There is no limit for association and collective booths, which remain open at the fair."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "publicado",
+          "lemma": "publicar",
+          "en": "published",
+          "pos": "verb"
+        },
+        {
+          "word": "ordenanza",
+          "lemma": "ordenanza",
+          "en": "regulation",
+          "pos": "noun"
+        },
+        {
+          "word": "casetas",
+          "lemma": "caseta",
+          "en": "booths/stalls",
+          "pos": "noun"
+        },
+        {
+          "word": "limitadas",
+          "lemma": "limitar",
+          "en": "limited",
+          "pos": "adjective"
+        },
+        {
+          "word": "explotación",
+          "lemma": "explotación",
+          "en": "operation/use",
+          "pos": "noun"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿En qué año se celebrará la Feria de Nuestra Señora de la Salud según el texto?",
+          "options": [
+            "2025",
+            "2026",
+            "2027"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas casetas jóvenes pueden haber como máximo?",
+          "options": [
+            "tres",
+            "seis",
+            "diez"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tipo de casetas no tiene límite de número?",
+          "options": [
+            "casetas jóvenes",
+            "casetas de restauración",
+            "casetas de asociaciones y colectivos"
+          ],
+          "answer": 2
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 5,
+        "level_fit": 4,
+        "translation": 5,
+        "issues": [
+          {
+            "type": "level",
+            "detail": "The terms \"ordenanza\", \"propuesta de explotación\" and \"parcelas\" may be above typical CEFR B1 vocabulary."
+          }
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "20minutos",
+      "title": "Feijóo promete gobernar \"para todos\" y avisa de la fuerza del PP en el futuro Ejecutivo: \"Tenemos el 72% de diputados del cambio\"",
+      "summary": "El líder del PP pide \"lealtad\" al Ejecutivo en funciones, \"especialmente en asuntos que comprometen al futuro del país\". \"Creo que debe actuar con responsabilidad y espero que así sea, así se lo pido Gobierno en funciones derrotado en las urnas\"",
+      "link": "https://www.20minutos.es/nacional/feijoo-promete-gobernar-para-todos-avisa-fuerza-pp-futuro-ejecutivo-tenemos-72-diputados-cambio_7068165_0.html",
+      "section": "Actualidad",
+      "title_adapted": "Feijóo promete gobernar para todos y destaca la fuerza del PP",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "Feijóo, líder del PP, dice que gobernará para todos.",
+          "en": "Feijóo, leader of the PP, says he will govern for everyone."
+        },
+        {
+          "es": "Avisa que el PP será fuerte en el futuro ejecutivo.",
+          "en": "He says the PP will be strong in the upcoming executive."
+        },
+        {
+          "es": "Pide lealtad al Gobierno en funciones, sobre todo en asuntos importantes.",
+          "en": "He asks for loyalty to the incumbent government, especially on important matters."
+        },
+        {
+          "es": "Afirma que el PP tiene el 72 % de los diputados del cambio.",
+          "en": "He states that the PP has 72% of the change deputies."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "líder",
+          "lemma": "líder",
+          "en": "leader",
+          "pos": "noun"
+        },
+        {
+          "word": "gobernará",
+          "lemma": "gobernar",
+          "en": "will govern",
+          "pos": "verb"
+        },
+        {
+          "word": "fuerte",
+          "lemma": "fuerte",
+          "en": "strong",
+          "pos": "adjective"
+        },
+        {
+          "word": "lealtad",
+          "lemma": "lealtad",
+          "en": "loyalty",
+          "pos": "noun"
+        },
+        {
+          "word": "asuntos importantes",
+          "lemma": "asunto importante",
+          "en": "important matters",
+          "pos": "expression"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Quién dice que gobernará para todos?",
+          "options": [
+            "Feijóo",
+            "el Gobierno",
+            "los diputados"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué porcentaje de diputados del cambio tiene el PP?",
+          "options": [
+            "50 %",
+            "72 %",
+            "90 %"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué pide Feijóo al Gobierno en funciones?",
+          "options": [
+            "Lealtad",
+            "Más fondos",
+            "Cambiar la ley"
+          ],
+          "answer": 0
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 3,
+        "level_fit": 4,
+        "translation": 3,
+        "issues": [
+          {
+            "type": "omission",
+            "detail": "Adapted text omits that the government in functions was defeated in the elections, a key contextual fact."
+          },
+          {
+            "type": "translation",
+            "detail": "The phrase \"upcoming executive\" is unnatural; a better rendering is \"future executive\"."
+          },
+          {
+            "type": "translation",
+            "detail": "The phrase \"change deputies\" is awkward; a more natural translation would be \"deputies of the change\" or \"change MPs\"."
+          }
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "ABC",
+      "title": "El PSOE se divide entre elegir ya al sucesor de Sánchez o aplazar las primarias hasta después de mayo",
+      "summary": "La dimisión de Pedro Sánchez como secretario general tras la derrota electoral del 29N ha abierto una brecha en el PSOE sobre la hoja de ruta para su sucesión. Con una gestora a punto de asumir de forma provisional las riendas de Ferraz (se elegirá este sábado), los líderes territoriales y municipales se han dividido entre quienes reclaman convocar primarias y un Congreso Extraordinario de inmediato -antes de las elecciones municipales y autonómicas del próximo mes de mayo- y quienes advierten de que abrir ahora una batalla orgánica desangraría al partido antes de los comicios.En el bloque que aboga por resolver la sucesión sin demora se han situado la presidenta de Navarra, María Chivite , y el secretario general del Partido Socialista de Euskadi (PSE), Eneko Andueza. Ambos coinciden en que prolongar la interinidad de una gestora durante medio año lastraría las opciones electorales del partido en los territorios.Chivite ha reclamado este martes una gestora «limitada en el tiempo» y defendió elegir al nuevo líder antes de la cita con las urnas de mayo al considerar que «no sería bueno» tener a los distintos aspirantes a la secretaría general «opinando en plena campaña de las autonómicas». «Dejar este melón abierto no es una buena idea», ha advertido la dirigente, quien ha descartado que exista un candidato favorito en el partido y rechazó el argumento de que el próximo líder pueda quedar quemado por un eventual revés en mayo: «Quienes nos presentamos en las autonómicas somos ",
+      "link": "https://www.abc.es/espana/psoe-divide-elegir-sucesor-sanchez-aplazar-primarias-20261201142956-nt.html",
+      "section": "Actualidad",
+      "title_adapted": "PSOE dividido sobre la sucesión de Pedro Sánchez",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "Pedro Sánchez ha dimitido como secretario general del PSOE tras la derrota del 29 de noviembre.",
+          "en": "Pedro Sánchez has resigned as secretary-general of the PSOE after the defeat on November 29."
+        },
+        {
+          "es": "La dimisión ha creado una división sobre cómo elegir al nuevo líder.",
+          "en": "The resignation has created a split over how to choose the new leader."
+        },
+        {
+          "es": "Algunos miembros quieren primarias y un congreso extraordinario antes de las elecciones de mayo.",
+          "en": "Some members want primaries and an extraordinary congress before the May elections."
+        },
+        {
+          "es": "Otros, como María Chivite y Eneko Andueza, piden elegir al sucesor pronto para no dañar la campaña.",
+          "en": "Others, such as María Chivite and Eneko Andueza, call for selecting the successor soon so as not to damage the campaign."
+        },
+        {
+          "es": "El sábado se elegirá una gestora provisional que dirigirá el partido hasta decidir el nuevo secretario.",
+          "en": "On Saturday a provisional manager will be elected to run the party until the new secretary is decided."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "dimitido",
+          "lemma": "dimitir",
+          "en": "resigned",
+          "pos": "verb"
+        },
+        {
+          "word": "secretario general",
+          "lemma": "secretario general",
+          "en": "general secretary",
+          "pos": "expression"
+        },
+        {
+          "word": "derrota",
+          "lemma": "derrota",
+          "en": "defeat",
+          "pos": "noun"
+        },
+        {
+          "word": "primarias",
+          "lemma": "primaria",
+          "en": "primary elections",
+          "pos": "noun"
+        },
+        {
+          "word": "congreso extraordinario",
+          "lemma": "congreso extraordinario",
+          "en": "extraordinary congress",
+          "pos": "expression"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Quién dimitió como secretario general del PSOE?",
+          "options": [
+            "Pedro Sánchez",
+            "María Chivite",
+            "Eneko Andueza"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué fecha marcó la derrota que provocó la dimisión?",
+          "options": [
+            "29 de noviembre",
+            "15 de octubre",
+            "1 de diciembre"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué se elegirá el sábado?",
+          "options": [
+            "un nuevo secretario",
+            "una gestora provisional",
+            "un presidente del gobierno"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 4,
+        "level_fit": 5,
+        "translation": 5,
+        "issues": []
+      },
+      "checks": []
+    },
+    {
+      "source": "ABC",
+      "title": "Alineaciones oficiales del Extremadura - Betis de la Copa del Rey 2026-2027: masiva rotación, con Fidalgo y Morante como novedades",
+      "summary": "Esta semana no hay jornada de Champions League pero sí eliminatoria de Copa del Rey para el Real Betis , que tras la derrota con el Rayo Vallecano en casa cambia de competición con el objetivo de seguir avanzando rondas en el torneo del KO. Hasta Almendralejo viaja el equipo de Pellegrini para enfrentarse en el estadio Francisco de la Hera, donde en tiempos recientes ya ha jugado hasta dos rondas de Copa, con el CD Extremadura , del Grupo 1 de la Primera Federación. Alberola Rojas ha sido el árbitro designado para este duelo entre azulgranas y verdiblancos. El Betis, con mucho más sufrimiento del esperado, superó hace un par de semanas al Navalcarnero , de Segunda Federación, en Alcorcón. En el tiempo de descuento, el delantero del filial Rodrigo Marina subió el 2-2 que llevó el partido a la prórroga en la que Riquelme, autor de un doblete en la noche madrileña, selló el pase verdiblanco para la siguiente ronda. Con el susto en el cuerpo siguió adelante el Betis , que luego empató en el derbi con el Sevilla (1-1), se aseguró su continuidad en la Champions entre los 24 mejores al ganar en Bratislava (0-2) y cayó inesperadamente con el Rayo Vallecano (0-1) en el estadio de la Cartuja.La probable alineación del Betis ante el ExtremaduraEl técnico chileno no quiere que se repita un episodio como el de Alcorcón y por ello ha viajado el equipo este mismo lunes hasta Mérida , donde pernoctará. El regreso de Ceballos es la gran novedad en la convocatoria. Con las ausencia por lesión ",
+      "link": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/alineaciones-probables-extremadura-betis-copa-rey-20262027-20261130123920-nts.html",
+      "section": "Deportes",
+      "title_adapted": "Betis vs Extremadura en la Copa del Rey",
+      "topic": "Deportes",
+      "pairs": [
+        {
+          "es": "El Real Betis jugará contra el Extremadura en la Copa del Rey.",
+          "en": "Real Betis will play against Extremadura in the Copa del Rey."
+        },
+        {
+          "es": "El partido será en el estadio Francisco de la Hera, en Almendralejo.",
+          "en": "The match will be at the Francisco de la Hera stadium in Almendralejo."
+        },
+        {
+          "es": "El árbitro será Alberola Rojas.",
+          "en": "The referee will be Alberola Rojas."
+        },
+        {
+          "es": "El entrenador Pellegrini ha cambiado la alineación, con Fidalgo y Morante como novedades.",
+          "en": "Coach Pellegrini has changed the lineup, with Fidalgo and Morante as new additions."
+        },
+        {
+          "es": "El equipo viajó el lunes a Mérida y pasará la noche allí.",
+          "en": "The team traveled on Monday to Mérida and will spend the night there."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "jugará",
+          "lemma": "jugar",
+          "en": "will play",
+          "pos": "verb"
+        },
+        {
+          "word": "Copa del Rey",
+          "lemma": "Copa del Rey",
+          "en": "King's Cup (football competition)",
+          "pos": "expression"
+        },
+        {
+          "word": "árbitro",
+          "lemma": "árbitro",
+          "en": "referee",
+          "pos": "noun"
+        },
+        {
+          "word": "alineación",
+          "lemma": "alineación",
+          "en": "line-up",
+          "pos": "noun"
+        },
+        {
+          "word": "viajó",
+          "lemma": "viajar",
+          "en": "traveled",
+          "pos": "verb"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Contra qué equipo jugará el Real Betis?",
+          "options": [
+            "Extremadura",
+            "Mérida",
+            "Almendralejo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde será el partido?",
+          "options": [
+            "Estadio Francisco de la Hera",
+            "Estadio La Cartuja",
+            "Estadio Santiago Bernabéu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién es el árbitro del partido?",
+          "options": [
+            "Alberola Rojas",
+            "Pellegrini",
+            "Fidalgo"
+          ],
+          "answer": 0
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 4,
+        "level_fit": 5,
+        "translation": 5,
+        "issues": []
+      },
+      "checks": []
+    },
+    {
+      "source": "20minutos",
+      "title": "Los polémicos comentarios desde Italia sobre el físico de Alcaraz: \"Lo detesto, es muy peludo... es un buey\"",
+      "summary": "La escritora española Carmen Llera carga contra el físico del tenista murciano en un programa de radio italiano.",
+      "link": "https://www.20minutos.es/deportes/tenis/los-polemicos-comentarios-desde-italia-sobre-fisico-carlos-alcaraz-detesto-es-muy-oscuro-muy-peludo-es-un-buey_7067963_0.html",
+      "section": "Deportes",
+      "title_adapted": "Carmen Llera critica el aspecto de Alcaraz en radio italiana",
+      "topic": "Deportes",
+      "pairs": [
+        {
+          "es": "La escritora española Carmen Llera habló en una radio italiana.",
+          "en": "The Spanish writer Carmen Llera spoke on an Italian radio station."
+        },
+        {
+          "es": "Criticó el físico del tenista español Carlos Alcaraz.",
+          "en": "She criticized the physique of the Spanish tennis player Carlos Alcaraz."
+        },
+        {
+          "es": "Dijo que lo detesta, que es muy peludo y parece un buey.",
+          "en": "She said she hates him, that he is very hairy and looks like an ox."
+        },
+        {
+          "es": "Sus comentarios causaron polémica en redes sociales.",
+          "en": "Her comments sparked controversy on social media."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "escritora",
+          "lemma": "escritor",
+          "en": "writer (female)",
+          "pos": "noun"
+        },
+        {
+          "word": "habló",
+          "lemma": "hablar",
+          "en": "spoke",
+          "pos": "verb"
+        },
+        {
+          "word": "criticó",
+          "lemma": "criticar",
+          "en": "criticized",
+          "pos": "verb"
+        },
+        {
+          "word": "físico",
+          "lemma": "físico",
+          "en": "physical appearance",
+          "pos": "noun"
+        },
+        {
+          "word": "peludo",
+          "lemma": "peludo",
+          "en": "hairy",
+          "pos": "adjective"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Quién habló en la radio italiana?",
+          "options": [
+            "Carmen Llera",
+            "Carlos Alcaraz",
+            "Una escritora francesa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué aspecto del tenista criticó la escritora?",
+          "options": [
+            "Su juego",
+            "Su físico",
+            "Su ropa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué reacción provocaron sus comentarios?",
+          "options": [
+            "Silencio",
+            "Polémica en redes sociales",
+            "Aplausos"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 5,
+        "level_fit": 4,
+        "translation": 5,
+        "issues": []
+      },
+      "checks": []
+    },
+    {
+      "source": "El País",
+      "title": "Hansi Flick, sobre De Jong: “Es una lesión que cuesta digerir”",
+      "summary": "El neerlandés estará cerca de cinco semanas de baja mientras el técnico recupera a Rodri, que apunta al once incial ante el Atlético este miércoles",
+      "link": "https://elpais.com/deportes/futbol/2026-12-01/hansi-flick-sobre-de-jong-es-una-lesion-que-cuesta-de-digerir.html",
+      "section": "Deportes",
+      "title_adapted": "Flick dice que la lesión de De Jong es difícil de aceptar",
+      "topic": "Deportes",
+      "pairs": [
+        {
+          "es": "Hansi Flick dice que la lesión de De Jong es difícil de aceptar.",
+          "en": "Hansi Flick says that De Jong's injury is hard to accept."
+        },
+        {
+          "es": "De Jong, jugador holandés, estará fuera unos cinco semanas.",
+          "en": "De Jong, a Dutch player, will be out for about five weeks."
+        },
+        {
+          "es": "El entrenador también está preparando a Rodri para el próximo partido.",
+          "en": "The coach is also preparing Rodri for the next match."
+        },
+        {
+          "es": "Rodri podría jugar en el once inicial contra el Atlético el miércoles.",
+          "en": "Rodri could start in the lineup against Atlético on Wednesday."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "lesión",
+          "lemma": "lesión",
+          "en": "injury",
+          "pos": "noun"
+        },
+        {
+          "word": "difícil",
+          "lemma": "difícil",
+          "en": "hard/difficult",
+          "pos": "adjective"
+        },
+        {
+          "word": "aceptar",
+          "lemma": "aceptar",
+          "en": "to accept",
+          "pos": "verb"
+        },
+        {
+          "word": "entrenador",
+          "lemma": "entrenador",
+          "en": "coach",
+          "pos": "noun"
+        },
+        {
+          "word": "próximo",
+          "lemma": "próximo",
+          "en": "next",
+          "pos": "adjective"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Quién dice que la lesión de De Jong es difícil de aceptar?",
+          "options": [
+            "Hansi Flick",
+            "Rodri",
+            "El entrenador"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuánto tiempo estará fuera De Jong?",
+          "options": [
+            "cinco días",
+            "cinco semanas",
+            "un mes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Contra qué equipo podría jugar Rodri en el once inicial?",
+          "options": [
+            "Barcelona",
+            "Atlético",
+            "Real Madrid"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 5,
+        "level_fit": 5,
+        "translation": 5,
+        "issues": []
+      },
+      "checks": []
+    },
+    {
+      "source": "ABC",
+      "title": "La Fundación Innovación Bankinter desvela los ganadores de la I Edición de los Premios Periodísticos de Innovación",
+      "summary": "La Fundación Innovación Bankinter hizo entrega, el 1 de diciembre, de los galardones de la primera edición de sus Premios Periodísticos de Innovación, un reconocimiento que pone en valor la labor de los medios de comunicación y periodistas que acercan los avances tecnológicos y científicos a la sociedad. La Gala tuvo lugar en el Auditorio Acciona Campus y contó con el periodista Federico Cardelús como maestro de ceremonias. En esta primera edición, el premio en la categoría de Prensa Impresa y Online recayó en el periodista de la Agencia Sinc, Alberto Payo, por su trabajo 'Chatbots y salud mental: ¿solución accesible o experimento peligroso?', categoría en la que el colaborador de ABC Empresa Alberto Velázquez fue finalista, por el reportaje 'Los robots sociales piden paso en los servicios públicos' .Alberto Payo y Lorenzo MiláIsabel Benítez y Álvaro Pascual LeoneNoelia Camacho y Cristina Garmendía En Radio y Pódcast, la periodista Isabel Rosa Benítez, de Canal Extremadura Radio, se alzó con el galardón por su reportaje '¡¿Órganos Impresos con 3D?!'. Por su parte, Noelia Camacho, de Telecinco, ha sido la ganadora en la categoría de Televisión y Vídeo por su pieza informativa 'Compartir la ubicación: ¿seguridad u obsesión?'. Cada uno de los ganadores de las tres categorías recibirá como premio una dotación económica de 10.000 euros brutos.Más de 500 trabajos presentadosLa elección de los ganadores, de entre más de 500 candidaturas, ha sido realizada por un jurado de reconocido",
+      "link": "https://www.abc.es/economia/agencia-sinc-canal-extremadura-radio-telecinco-ganadores-20261201170639-nt.html",
+      "section": "Economía",
+      "title_adapted": "Fundación Innovación Bankinter entrega premios de periodismo de innovación",
+      "topic": "Cultura",
+      "pairs": [
+        {
+          "es": "La Fundación Innovación Bankinter entregó los premios el 1 de diciembre en el Auditorio Acciona Campus.",
+          "en": "The Bankinter Innovation Foundation presented the awards on December 1 at the Acciona Campus Auditorium."
+        },
+        {
+          "es": "Federico Cardelús fue el maestro de ceremonias de la gala.",
+          "en": "Federico Cardelús was the master of ceremonies for the gala."
+        },
+        {
+          "es": "Alberto Payo ganó la categoría de Prensa Impresa y Online por su reportaje sobre chatbots y salud mental.",
+          "en": "Alberto Payo won the Print and Online Press category for his report on chatbots and mental health."
+        },
+        {
+          "es": "Isabel Rosa Benítez recibió el premio de Radio y Pódcast por su historia de órganos impresos en 3D.",
+          "en": "Isabel Rosa Benítez received the Radio and Podcast award for her story about 3D-printed organs."
+        },
+        {
+          "es": "Noelia Camacho ganó la categoría de Televisión y Vídeo con su pieza sobre compartir la ubicación.",
+          "en": "Noelia Camacho won the Television and Video category with her piece on sharing location."
+        },
+        {
+          "es": "Cada ganador obtuvo una dotación de 10.000 euros y fueron elegidos entre más de 500 candidaturas.",
+          "en": "Each winner received a grant of €10,000 and were selected from more than 500 applications."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "entregó",
+          "lemma": "entregar",
+          "en": "delivered",
+          "pos": "verb"
+        },
+        {
+          "word": "premios",
+          "lemma": "premio",
+          "en": "awards",
+          "pos": "noun"
+        },
+        {
+          "word": "maestro de ceremonias",
+          "lemma": "maestro de ceremonias",
+          "en": "master of ceremonies",
+          "pos": "expression"
+        },
+        {
+          "word": "categoría",
+          "lemma": "categoría",
+          "en": "category",
+          "pos": "noun"
+        },
+        {
+          "word": "candidaturas",
+          "lemma": "candidatura",
+          "en": "applications",
+          "pos": "noun"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿En qué fecha se entregaron los premios?",
+          "options": [
+            "1 de diciembre",
+            "15 de noviembre",
+            "30 de octubre"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién fue el maestro de ceremonias?",
+          "options": [
+            "Federico Cardelús",
+            "Alberto Payo",
+            "Isabel Rosa Benítez"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuánto dinero recibió cada ganador?",
+          "options": [
+            "5.000 euros",
+            "10.000 euros",
+            "15.000 euros"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 4,
+        "level_fit": 5,
+        "translation": 5,
+        "issues": [
+          {
+            "type": "omission",
+            "detail": "The adapted text does not mention that this was the first edition of the Premios Periodísticos de Innovación."
+          },
+          {
+            "type": "omission",
+            "detail": "The specific name of the awards (Premios Periodísticos de Innovación) is omitted, only referred to as \"los premios\"."
+          }
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "20minutos",
+      "title": "El cambio de Gobierno abre un nuevo horizonte para las participaciones del Estado en las grandes empresas",
+      "summary": "El PP se compromete a revisar las participaciones sin interés estratégico, mientras Vox no concreta privatizaciones y las cuentas públicas dejan un margen de maniobra limitado.",
+      "link": "https://www.20minutos.es/lainformacion/empresas/cambio-gobierno-abre-horizonte-participaciones-estado-grandes-empresas_7067676_0.html",
+      "section": "Economía",
+      "title_adapted": "Nuevo Gobierno revisará la participación del Estado en empresas",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "El Partido Popular dice que revisará las participaciones del Estado sin interés estratégico.",
+          "en": "The Popular Party says it will review the state's shareholdings without strategic interest."
+        },
+        {
+          "es": "Vox no ha concretado planes de privatización.",
+          "en": "Vox has not outlined any privatization plans."
+        },
+        {
+          "es": "Las cuentas públicas dejan poco margen de maniobra.",
+          "en": "The public accounts leave little room for maneuver."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "revisará",
+          "lemma": "revisar",
+          "en": "will review",
+          "pos": "verb"
+        },
+        {
+          "word": "participaciones",
+          "lemma": "participación",
+          "en": "participations (shares)",
+          "pos": "noun"
+        },
+        {
+          "word": "interés estratégico",
+          "lemma": "interés estratégico",
+          "en": "strategic interest",
+          "pos": "expression"
+        },
+        {
+          "word": "concretado",
+          "lemma": "concretar",
+          "en": "has concretized / finalized",
+          "pos": "verb"
+        },
+        {
+          "word": "margen de maniobra",
+          "lemma": "margen de maniobra",
+          "en": "room for maneuver",
+          "pos": "expression"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Qué dice el Partido Popular que hará?",
+          "options": [
+            "revisará las participaciones del Estado",
+            "concretará planes de privatización",
+            "aumentará los impuestos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué partido no ha concretado planes de privatización?",
+          "options": [
+            "Partido Popular",
+            "Vox",
+            "PSOE"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dejan las cuentas públicas?",
+          "options": [
+            "mucho margen de maniobra",
+            "poco margen de maniobra",
+            "ningún margen"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "accuracy": 5,
+        "omissions": 4,
+        "level_fit": 4,
+        "translation": 5,
+        "issues": [
+          {
+            "type": "omission",
+            "detail": "The opening sentence about the government change opening a new horizon for state holdings is omitted, removing the contextual 'when' and main reason for the parties' statements."
+          }
+        ]
+      },
+      "checks": []
+    },
+    {
+      "source": "El País",
+      "title": "Los empresarios advierten al próximo gobierno de que España necesita más mano de obra extranjera",
+      "summary": "Las asociaciones patronales esperan que Vox suavice su posición en migración si entra en el ejecutivo",
+      "link": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
+      "section": "Economía",
+      "title_adapted": "Empresarios piden más trabajadores extranjeros al nuevo gobierno",
+      "topic": "Política",
+      "pairs": [
+        {
+          "es": "Las asociaciones patronales advierten al próximo gobierno que España necesita más mano de obra extranjera.",
+          "en": "Employer associations warn the next government that Spain needs more foreign labor."
+        },
+        {
+          "es": "Dicen que la falta de trabajadores afecta a la economía del país.",
+          "en": "They say that the lack of workers affects the country's economy."
+        },
+        {
+          "es": "Creen que el partido Vox cambiará su postura sobre migración si entra en el ejecutivo.",
+          "en": "They believe that the Vox party will change its stance on migration if it enters the executive."
+        },
+        {
+          "es": "Quieren una política migratoria más flexible para cubrir los puestos vacantes.",
+          "en": "They want a more flexible migration policy to fill vacant positions."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "asociaciones patronales",
+          "lemma": "asociación patronal",
+          "en": "employers' associations",
+          "pos": "expression"
+        },
+        {
+          "word": "mano de obra extranjera",
+          "lemma": "mano de obra",
+          "en": "foreign labor",
+          "pos": "expression"
+        },
+        {
+          "word": "afecta",
+          "lemma": "afectar",
+          "en": "affects",
+          "pos": "verb"
+        },
+        {
+          "word": "puestos vacantes",
+          "lemma": "puesto vacante",
+          "en": "vacant positions",
+          "pos": "expression"
+        },
+        {
+          "word": "flexible",
+          "lemma": "flexible",
+          "en": "flexible",
+          "pos": "adjective"
+        }
+      ],
+      "questions": [
+        {
+          "q": "¿Qué advierten las asociaciones patronales al próximo gobierno?",
+          "options": [
+            "Que hay suficiente mano de obra",
+            "Que España necesita más mano de obra extranjera",
+            "Que la economía está bien"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Según el texto, ¿qué cambiaría el partido Vox si entra en el ejecutivo?",
+          "options": [
+            "Su postura sobre migración",
+            "Su política económica",
+            "Su líder"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué tipo de política migratoria quieren?",
+          "options": [
+            "Más restrictiva",
+            "Más flexible",
+            "Sin cambios"
+          ],
+          "answer": 1
+        }
+      ],
+      "evaluation": {
+        "accuracy": 2,
+        "omissions": 5,
+        "level_fit": 4,
+        "translation": 5,
+        "issues": [
+          {
+            "type": "distortion",
+            "detail": "Added claim that lack of workers affects the economy, which is not in the original."
+          },
+          {
+            "type": "distortion",
+            "detail": "Added statement that they want a more flexible migration policy, not present in the original."
+          }
+        ]
+      },
+      "checks": []
+    }
+  ]
+}

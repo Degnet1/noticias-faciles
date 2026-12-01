@@ -1,0 +1,58 @@
+# Runs the pipeline every morning on GitHub's servers and saves the new day's news to the repo.
+# Setup: add your Groq key as a repository secret named GROQ_API_KEY (see README).
+name: Daily news
+
+on:
+  schedule:
+    # 08:00 UTC = 09:00 in Madrid in winter (10:00 in summer).
+    # GitHub may start scheduled runs 10-30+ minutes late.
+    - cron: "0 8 * * *"
+  workflow_dispatch: # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write # needed to save the new data/ and site/ files back to the repo
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Check that the API key secret exists
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          if [ -z "$GROQ_API_KEY" ]; then
+            echo "::error::Secret GROQ_API_KEY is missing. Add it under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Fetch news and run the prompt chain
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python pipeline.py
+
+      - name: Save the new day to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Daily news $(date -u +%F)"
+            git push
+          fi

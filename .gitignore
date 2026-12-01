@@ -1,0 +1,18 @@
+# Secrets - NEVER upload your API key
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local logs
+logs/
+
+# Demo page with sample articles (local only)
+data/0000-demo.json
+site/0000-demo.html
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
